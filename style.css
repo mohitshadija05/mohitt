@@ -1,0 +1,224 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+background:#07111f;
+
+height:100vh;
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+}
+
+/* Stars */
+
+.stars{
+
+position:fixed;
+
+inset:0;
+
+background-image:
+radial-gradient(2px 2px at 20px 30px,#fff,transparent),
+radial-gradient(2px 2px at 120px 100px,#fff,transparent),
+radial-gradient(2px 2px at 260px 200px,#fff,transparent),
+radial-gradient(2px 2px at 450px 80px,#fff,transparent),
+radial-gradient(2px 2px at 600px 180px,#fff,transparent),
+radial-gradient(2px 2px at 850px 250px,#fff,transparent);
+
+background-size:900px 450px;
+
+animation:stars 35s linear infinite;
+
+opacity:.9;
+
+}
+
+@keyframes stars{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-450px);
+
+}
+
+}
+
+/* Moon */
+
+.moon{
+
+position:fixed;
+
+top:50px;
+
+right:70px;
+
+width:100px;
+
+height:100px;
+
+border-radius:50%;
+
+background:#fff8dc;
+
+box-shadow:
+0 0 30px rgba(255,255,180,.9),
+0 0 70px rgba(255,255,180,.4);
+
+}
+
+/* Chat Box */
+
+.chat{
+
+width:90%;
+
+max-width:600px;
+
+height:75vh;
+
+padding:30px;
+
+overflow-y:auto;
+
+backdrop-filter:blur(15px);
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:25px;
+
+box-shadow:0 0 40px rgba(0,0,0,.4);
+
+}
+
+/* Message Bubble */
+
+.message{
+
+background:rgba(255,255,255,.12);
+
+padding:15px 20px;
+
+border-radius:18px;
+
+margin:18px 0;
+
+display:inline-block;
+
+max-width:85%;
+
+font-size:20px;
+
+line-height:1.5;
+
+animation:slide .8s ease;
+
+}
+
+@keyframes slide{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Typing */
+
+.typing{
+
+display:flex;
+
+gap:8px;
+
+margin-top:20px;
+
+}
+
+.typing span{
+
+width:10px;
+
+height:10px;
+
+border-radius:50%;
+
+background:white;
+
+animation:bounce 1.2s infinite;
+
+}
+
+.typing span:nth-child(2){
+
+animation-delay:.2s;
+
+}
+
+.typing span:nth-child(3){
+
+animation-delay:.4s;
+
+}
+
+@keyframes bounce{
+
+0%,80%,100%{
+
+transform:scale(.4);
+
+opacity:.3;
+
+}
+
+40%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+/* Scroll */
+
+.chat::-webkit-scrollbar{
+
+display:none;
+
+}
